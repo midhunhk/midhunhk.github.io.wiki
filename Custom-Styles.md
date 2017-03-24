@@ -9,3 +9,4 @@ Some custom styles that can be used in the blog are created at [custom.css](http
 | mexican-red |  
 | midnight-blue |  
 | rocket-red |  
+| gulf-stream|  

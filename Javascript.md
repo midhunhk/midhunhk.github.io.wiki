@@ -20,3 +20,11 @@ IIFE can be used to avoid variable hoisting from within blocks, protect agains
     (function () {
 	    // iffy body
     })();
+
+### Function Expression
+
+    var myFunction = function [name]([param1[, ...]]) {  
+       statements;  
+    };
+
+A function expression is very similar to and has almost the same syntax as a function statement. The main difference between a function expression and a function statement is the function name, which can be omitted in function expressions to create anonymous functions. A function expression can be used as a IIFE (Immediately Invoked Function Expression) which runs as soon as it is defined. 

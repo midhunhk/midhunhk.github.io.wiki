@@ -1,6 +1,6 @@
-## Release Changelog
+## Release Checklist
 
-> App-Name Release-Name Changelog
+> App-Name Release-Name Checklist
 
 \- [ ] Verify string translations if applicable  
 \- [ ] Update Version Name and Code in build.gradle  

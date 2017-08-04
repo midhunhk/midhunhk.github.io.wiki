@@ -7,7 +7,7 @@
 **Templates**
 * [[Header with Div]]
 * [[Header with Image]]
-* [[Release-Changelog]]
+* [[Release-Checklist]]
 
 **Learnings**
 * [[Javascript]]

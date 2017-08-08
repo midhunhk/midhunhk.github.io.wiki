@@ -11,5 +11,6 @@
 \- [ ] Create Beta Release in Google Play Console  
 \- [ ] Add Change history to VersionHistory.md  
 \- [ ] Upload apk and verify details  
+\- [ ] Upload Deobfuscation file if applicable
 \- [ ] Publish to Beta  
 \- [ ] Complete the Milestone and Tag as release  

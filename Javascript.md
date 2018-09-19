@@ -5,9 +5,10 @@
     }
 
 This creates a global variable `b`, assigns the value 0 and then creates a local variable `a` and assigns the value of `b` to it.
-
- `b = 0;`  
- `var a = b;`
+```
+ b = 0;
+ var a = b;
+```
 
 ### IIFE (iffy)
 

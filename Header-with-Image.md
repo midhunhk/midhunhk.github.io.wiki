@@ -1,8 +1,9 @@
-
-\---  
+```markdown
+---  
 layout: post  
-title: \<title\>  
+title: <title>  
 category: Dev  
-tags: \[app, android\]  
-\---  
-\!\[description\]\(/public/images/image.png\)
+tags: [app, android]  
+---  
+![description](/public/images/image.png)
+```

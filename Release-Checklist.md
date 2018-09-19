@@ -1,4 +1,3 @@
-## Release Checklist
 
 ```markdown
 > App-Name Release-Name Checklist

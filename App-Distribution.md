@@ -6,7 +6,7 @@ This page consolidates the various resources and their specifics required for di
 
 ***
 
-### Samsung App Store
+### Samsung Galaxy Store
  - Application Title: 
  - Description: 
  - App Icon: PNG format (512 X 512 pixels)
@@ -34,3 +34,19 @@ This page consolidates the various resources and their specifics required for di
     - 800 x 480px, 1024 x 600px, 1280 x 720px, 1280 x 800px, 1920 x 1080px, 1920 x 1200px, or 2560 x 1600px (portrait or landscape)
  - Promotional Image: 1024 x 500px (landscape only) PNG or JPG  
 [Link to Developer Page](https://developer.amazon.com/myapps.html)
+
+***
+
+### Distinguish between Installed sources
+
+`PackageManager packageManager = context.getPackageManager();  `  
+`String installerPackageName = packageManager.getInstallerPackageName(context.getPackageName());  `  
+`if(installerPackageName.equals("com.sec.android.app.samsungapps")) {  `  
+ `// Galaxy Apps  `  
+`} else if (installerPackageName.equals("com.android.vending")) {  `  
+ `// Google Play  `  
+`} else if (installerPackageName.equals("com.amazon.venezia")){  `  
+ `// Amazon Play Store  `  
+`} else {  `  
+  `// Other channel  `  
+`}`  

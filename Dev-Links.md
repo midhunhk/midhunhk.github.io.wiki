@@ -15,3 +15,5 @@ https://insomnia.rest/
 ### How to move index page to site/blog
 https://github.com/poole/poole/issues/101  
 eg; https://github.com/solomkinmv/solomkinmv.github.io  
+
+https://github.com/chrisrhymes/bulma-clean-theme/issues/23

@@ -1,25 +1,25 @@
 Centering a div
 ===============
+Given an html like this
 ```html
 <div class="parent">
-	<div>
+  <div> content </div
 </div>
 ```
+### Using grid
 ```css
 .parent{
-	display: grid;
-	place-content:center;
-	height: 100vh;
+  display: grid;
+  //place-content: center;
+  place-items: center;
 }
 ```
-2nd method
+### Using Flex
 ```css
-.content{
-	width:100%;
-	height:100vh;
-	display: flex;
-	justify-content: center;
-	align-items: center;
+.parent{
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 ```
 
